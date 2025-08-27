@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <base target="_blank" />
+    <meta charset="UTF-8" />
+    <meta name="application-name" content="Anav" />
+    <link rel="icon" href="/favicon.ico" />
+    <link rel="manifest" href="manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <style>
+      body {
+        margin: 0;
+        background-color: white;
+      }
+
+      html.dark body {
+        /* gray-900 */
+        background-color: oklch(21% 0.034 264.665);
+
+        @media print {
+          background-color: white;
+        }
+      }
+
+      #app {
+        height: 100vh;
+        display: flex;
+        overflow-y: hidden;
+
+        @media print {
+          height: auto;
+          overflow: visible;
+        }
+      }
+
+      #splashscreen {
+        height: 100%;
+        width: 100%;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+
+        & img {
+          width: 16rem;
+        }
+      }
+
+      #light-logo {
+        display: none;
+      }
+
+      #dark-logo {
+        display: inherit;
+      }
+
+      html.dark {
+        #light-logo {
+          display: inherit;
+        }
+
+        #dark-logo {
+          display: none;
+        }
+      }
+    </style>
+
+    <title>Build Canceled</title>
+  </head>
+  <body>
+    <div id="app">
+      <div id="splashscreen"></div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

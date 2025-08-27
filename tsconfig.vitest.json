@@ -1,0 +1,18 @@
+{
+  "extends": "./tsconfig.app.json",
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.vitest.tsbuildinfo",
+
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "src/**/__tests__/*",
+    "src/**/stores/*",
+    "env.d.ts",
+    "./auto-imports.d.ts",
+    "./typed-router.d.ts"
+  ],
+  "exclude": ["src/**/*.cy.ts"]
+}

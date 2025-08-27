@@ -1,0 +1,53 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+.DS_Store
+dist
+dist-ssr
+coverage
+*.local
+
+/cypress/videos/
+/cypress/screenshots/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/i18n-ally-reviews.yml
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# TypeScript Build
+tsconfig.app.tsbuildinfo
+
+# Vite timestamp
+vite.config.ts.timestamp*
+
+# Cache ESLint
+.eslintcache
+
+# Spécification OpenAPI et Kubb
+anav-openapi.json
+src/gen/schemas
+
+# Sentry Config File
+.env.sentry-build-plugin
+
+todo.md
+todo.txt
+.aider*
+
+*storybook.log
+storybook-static

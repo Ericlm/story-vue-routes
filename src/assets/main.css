@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+@plugin "@tailwindcss/typography";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --animate-accordion-slide-down: accordion-slide-down 200ms ease-out;
+  --animate-accordion-slide-up: accordion-slide-up 100ms ease-out;
+  --animate-collapsible-slide-down: collapsible-slide-down 100ms ease-out;
+  --animate-collapsible-slide-up: collapsible-slide-up 100ms ease-out;
+
+  --background-image-check: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='white' xmlns='http://www.w3.org/2000/svg'%3e%3cpath d='M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z'/%3e%3c/svg%3e");
+  --background-image-indeterminate: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 16 16'%3e%3cpath stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 8h8'/%3e%3c/svg%3e");
+
+  --padding-drawer: calc(var(--drawer-width) - 4rem);
+
+  --transition-property-position-size: top, right, bottom, left, width, height;
+
+  --ease-steep-out: cubic-bezier(0.06, 1.03, 0, 0.92);
+
+  @keyframes accordion-slide-down {
+    0% {
+      height: 0;
+    }
+    100% {
+      height: var(--reka-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-slide-up {
+    0% {
+      height: var(--reka-accordion-content-height);
+    }
+    100% {
+      height: 0;
+    }
+  }
+
+  @keyframes collapsible-slide-down {
+    0% {
+      height: 0;
+    }
+    100% {
+      height: var(--reka-collapsible-content-height);
+    }
+  }
+
+  @keyframes collapsible-slide-up {
+    0% {
+      height: var(--reka-collapsible-content-height);
+    }
+    100% {
+      height: 0;
+    }
+  }
+}
